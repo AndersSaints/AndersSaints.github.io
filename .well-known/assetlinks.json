@@ -2,7 +2,7 @@
   "relation": ["delegate_permission/common.handle_all_urls"],
   "target": {
     "namespace": "android_app",
-    "package_name": "com.creativemindplay.outloud",
+    "package_name": "com.creativemindplay.easytolearn",
     "sha256_cert_fingerprints": ["69:59:C1:6E:1C:19:64:81:1B:2E:6A:DC:78:07:4B:A5:D1:C4:35:49:30:86:B5:A6:7A:82:68:1D:99:1E:A0:4E"]
   }
 }]
